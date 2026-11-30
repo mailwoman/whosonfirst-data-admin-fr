@@ -12,6 +12,38 @@
     "iso:country":"FR",
     "lbl:latitude":45.779845,
     "lbl:longitude":4.819985,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 6543970: \"Lyon 04\"",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/6543970"
+        },
+        {
+            "citation":"GeoNames row 6543970: \"Lyon 04\"",
+            "property":"name:und_x_variant",
+            "url":"https://www.geonames.org/6543970"
+        },
+        {
+            "citation":"GeoNames row 6543970: \"Lyon 4\"",
+            "property":"name:und_x_variant",
+            "url":"https://www.geonames.org/6543970"
+        },
+        {
+            "citation":"GeoNames row 6543970: \"Lyon 4e\"",
+            "property":"name:und_x_variant",
+            "url":"https://www.geonames.org/6543970"
+        },
+        {
+            "citation":"GeoNames row 6543970: \"Lyon 4eme\"",
+            "property":"name:und_x_variant",
+            "url":"https://www.geonames.org/6543970"
+        },
+        {
+            "citation":"GeoNames row 6543970: \"Lyon 4\u00e8me\"",
+            "property":"name:und_x_variant",
+            "url":"https://www.geonames.org/6543970"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "name:eng_x_preferred":[
@@ -26,6 +58,13 @@
     "name:fra_x_variant":[
         "Lyon--4E--Arrondissement",
         "4e Arrondissement"
+    ],
+    "name:und_x_variant":[
+        "Lyon 04",
+        "Lyon 4",
+        "Lyon 4e",
+        "Lyon 4eme",
+        "Lyon 4\u00e8me"
     ],
     "qs:a0":"France",
     "qs:a1":"RHONE",
@@ -53,7 +92,9 @@
         102072419
     ],
     "wof:breaches":[],
-    "wof:concordances":{},
+    "wof:concordances":{
+        "gn:id":6543970
+    },
     "wof:country":"FR",
     "wof:geomhash":"9ae59af22da769edd6893d703b3123a7",
     "wof:hierarchy":[
@@ -70,7 +111,7 @@
         }
     ],
     "wof:id":1360698483,
-    "wof:lastmodified":1540844728,
+    "wof:lastmodified":1796066469,
     "wof:name":"4th Arrondissement",
     "wof:parent_id":101749431,
     "wof:placetype":"borough",

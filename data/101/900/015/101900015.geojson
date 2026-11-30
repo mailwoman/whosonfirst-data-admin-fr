@@ -13,6 +13,12 @@
     "iso:country":"FR",
     "lbl:latitude":49.821864,
     "lbl:longitude":3.241931,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row spr id=404410819 name=Saint-Quentin: \"Saint-Quentin is its own commune and the seat of its arrondissement; Dallon is a neighbouring village of about 400 people.\"",
+            "property":"wof:parent_id"
+        }
+    ],
     "mps:latitude":49.821864,
     "mps:longitude":3.241931,
     "mz:hierarchy_label":1,
@@ -427,14 +433,14 @@
     "src:population":"geonames",
     "wd:wordcount":1541,
     "wof:belongsto":[
-        85683247,
-        102191581,
-        404228009,
-        404379863,
         85633147,
-        1108826399,
+        85683247,
+        102072337,
+        102191581,
         136253037,
-        102069685
+        404228009,
+        404410819,
+        1108826399
     ],
     "wof:breaches":[],
     "wof:concordances":{
@@ -456,9 +462,9 @@
         {
             "continent_id":102191581,
             "country_id":85633147,
-            "county_id":102069685,
+            "county_id":102072337,
             "empire_id":136253037,
-            "localadmin_id":404379863,
+            "localadmin_id":404410819,
             "locality_id":101900015,
             "macrocounty_id":404228009,
             "macroregion_id":1108826399,
@@ -466,9 +472,9 @@
         }
     ],
     "wof:id":101900015,
-    "wof:lastmodified":1690895416,
+    "wof:lastmodified":1796066469,
     "wof:name":"Saint-Quentin",
-    "wof:parent_id":404379863,
+    "wof:parent_id":404410819,
     "wof:placetype":"locality",
     "wof:population":55407,
     "wof:population_rank":8,

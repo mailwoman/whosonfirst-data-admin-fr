@@ -39,6 +39,13 @@
     "iso:country":"FR",
     "lbl:latitude":45.752181,
     "lbl:longitude":4.840823,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 2996944: \"Lyon\"",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/2996944"
+        }
+    ],
     "mps:latitude":45.752181,
     "mps:longitude":4.840823,
     "mz:hierarchy_label":1,
@@ -783,7 +790,7 @@
         "dbp:id":"Lyon",
         "fb:id":"en.lyon",
         "fct:id":"0a65c19a-8f76-11e1-848f-cfd5bf3ef515",
-        "gn:id":2996934,
+        "gn:id":2996944,
         "gp:id":609128,
         "loc:id":"n81086849",
         "ne:id":1159150845,
@@ -820,7 +827,7 @@
     "wof:lang":[
         "fre"
     ],
-    "wof:lastmodified":1690897578,
+    "wof:lastmodified":1796066469,
     "wof:megacity":1,
     "wof:name":"Lyon",
     "wof:parent_id":102072419,

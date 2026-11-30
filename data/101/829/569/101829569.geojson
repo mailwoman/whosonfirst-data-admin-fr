@@ -13,6 +13,13 @@
     "iso:country":"FR",
     "lbl:latitude":47.58457,
     "lbl:longitude":7.56403,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 2978742: \"Saint-Louis\"",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/2978742"
+        }
+    ],
     "mps:latitude":47.58457,
     "mps:longitude":7.56403,
     "mz:hierarchy_label":1,
@@ -451,7 +458,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "fct:id":"0a43222a-8f76-11e1-848f-cfd5bf3ef515",
-        "gn:id":2978739,
+        "gn:id":2978742,
         "gp:id":625303,
         "qs:id":239784,
         "qs_pg:id":1064684,
@@ -484,7 +491,7 @@
     "wof:lang":[
         "fre"
     ],
-    "wof:lastmodified":1690895905,
+    "wof:lastmodified":1796066469,
     "wof:name":"Saint-Louis",
     "wof:parent_id":404359481,
     "wof:placetype":"locality",

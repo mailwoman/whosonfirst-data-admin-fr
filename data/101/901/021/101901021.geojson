@@ -13,6 +13,12 @@
     "iso:country":"FR",
     "lbl:latitude":49.899796,
     "lbl:longitude":2.2163,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row spr id=1159322001 name=Amiens: \"Amiens (pop 143086) is parented to the commune of Saveuse (pop 932), a village to its west, while the current localadmin 1159322001 Amiens (pop 134057, 49.9034,2.2857) under county 102072477 Amiens is the city's own commune.\"",
+            "property":"wof:parent_id"
+        }
+    ],
     "mps:latitude":49.899796,
     "mps:longitude":2.2163,
     "mz:hierarchy_label":1,
@@ -574,14 +580,14 @@
     "wd:longitude":2.297778,
     "wd:wordcount":27631,
     "wof:belongsto":[
-        85683363,
-        102191581,
-        404227973,
-        404357665,
         85633147,
-        1108826399,
+        85683363,
+        102072477,
+        102191581,
         136253037,
-        102065555
+        404227973,
+        1108826399,
+        1159322001
     ],
     "wof:breaches":[],
     "wof:concordances":{
@@ -603,9 +609,9 @@
         {
             "continent_id":102191581,
             "country_id":85633147,
-            "county_id":102065555,
+            "county_id":102072477,
             "empire_id":136253037,
-            "localadmin_id":404357665,
+            "localadmin_id":1159322001,
             "locality_id":101901021,
             "macrocounty_id":404227973,
             "macroregion_id":1108826399,
@@ -616,9 +622,9 @@
     "wof:lang":[
         "fre"
     ],
-    "wof:lastmodified":1690895584,
+    "wof:lastmodified":1796066469,
     "wof:name":"Amiens",
-    "wof:parent_id":404357665,
+    "wof:parent_id":1159322001,
     "wof:placetype":"locality",
     "wof:population":143086,
     "wof:population_rank":9,

@@ -12,6 +12,13 @@
     "iso:country":"FR",
     "lbl:latitude":48.855626,
     "lbl:longitude":2.355374,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 3013131: \"Paris 04 H\u00f4tel-de-Ville\"",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/3013131"
+        }
+    ],
     "mps:latitude":48.855626,
     "mps:longitude":2.355374,
     "mz:hierarchy_label":1,
@@ -48,6 +55,7 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
+        "gn:id":3013131,
         "wd:id":"Q230127"
     },
     "wof:country":"FR",
@@ -64,7 +72,7 @@
         }
     ],
     "wof:id":1158894237,
-    "wof:lastmodified":1644948154,
+    "wof:lastmodified":1796066469,
     "wof:name":"4th Arrondissement",
     "wof:parent_id":101751119,
     "wof:placetype":"borough",

@@ -16,6 +16,13 @@
     "iso:country":"FR",
     "lbl:latitude":49.410549,
     "lbl:longitude":1.098126,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 2974153: \"Sotteville-l\u00e8s-Rouen\"",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/2974153"
+        }
+    ],
     "mps:latitude":49.410549,
     "mps:longitude":1.098126,
     "mz:hierarchy_label":1,
@@ -377,7 +384,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "fct:id":"0a4ff982-8f76-11e1-848f-cfd5bf3ef515",
-        "gn:id":2974154,
+        "gn:id":2974153,
         "gp:id":622465,
         "qs:id":1185294,
         "qs_pg:id":1231656,
@@ -416,7 +423,7 @@
     "wof:lang":[
         "fre"
     ],
-    "wof:lastmodified":1690898023,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sotteville-l\u00e8s-Rouen",
     "wof:parent_id":1159322559,
     "wof:placetype":"locality",

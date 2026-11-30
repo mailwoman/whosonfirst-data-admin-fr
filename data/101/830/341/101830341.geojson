@@ -13,6 +13,13 @@
     "iso:country":"FR",
     "lbl:latitude":43.450961,
     "lbl:longitude":5.243982,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 2967870: \"Vitrolles\"",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/2967870"
+        }
+    ],
     "mps:latitude":43.450961,
     "mps:longitude":5.243982,
     "mz:hierarchy_label":1,
@@ -361,7 +368,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "fct:id":"0a4e6860-8f76-11e1-848f-cfd5bf3ef515",
-        "gn:id":2967868,
+        "gn:id":2967870,
         "gp:id":632482,
         "qs:id":977413,
         "qs_pg:id":249788,
@@ -394,7 +401,7 @@
     "wof:lang":[
         "fre"
     ],
-    "wof:lastmodified":1690899965,
+    "wof:lastmodified":1796066469,
     "wof:name":"Vitrolles",
     "wof:parent_id":1159322315,
     "wof:placetype":"locality",

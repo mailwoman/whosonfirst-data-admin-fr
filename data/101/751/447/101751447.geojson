@@ -13,6 +13,13 @@
     "iso:country":"FR",
     "lbl:latitude":49.439185,
     "lbl:longitude":1.092472,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 2982652: \"Rouen\"",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/2982652"
+        }
+    ],
     "mps:latitude":49.439185,
     "mps:longitude":1.092472,
     "mz:hierarchy_label":1,
@@ -620,7 +627,7 @@
     ],
     "wof:concordances":{
         "fct:id":"0a5186bc-8f76-11e1-848f-cfd5bf3ef515",
-        "gn:id":2982289,
+        "gn:id":2982652,
         "gp:id":620371,
         "loc:id":"n79072715",
         "qs:id":1041067,
@@ -655,7 +662,7 @@
     "wof:lang":[
         "fre"
     ],
-    "wof:lastmodified":1690898008,
+    "wof:lastmodified":1796066469,
     "wof:name":"Rouen",
     "wof:parent_id":1159322561,
     "wof:placetype":"locality",

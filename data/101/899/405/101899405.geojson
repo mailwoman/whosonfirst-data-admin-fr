@@ -28,6 +28,36 @@
     "iso:country":"FR",
     "lbl:latitude":50.19984,
     "lbl:longitude":2.75819,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=101899405 name=Boiry-Saint-Martin language=unk privateuse=variant: \"These rows are the neighbouring commune Boiry-Saint-Martin in several scripts, not a name of Boiry-Sainte-Rictrude.\"",
+            "property":"name:unk_x_variant"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=101899405 name=\u0411\u0443\u0430\u0440\u0438-\u0421\u0435\u043d-\u041c\u0430\u0440\u0442\u0435\u043d language=kaz privateuse=variant: \"These rows are the neighbouring commune Boiry-Saint-Martin in several scripts, not a name of Boiry-Sainte-Rictrude.\"",
+            "property":"name:kaz_x_variant"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=101899405 name=\u0411\u043e\u0430\u0440\u0438 \u0421\u0435\u043d \u041c\u0430\u0440\u0442\u0435\u043d language=srp privateuse=variant: \"These rows are the neighbouring commune Boiry-Saint-Martin in several scripts, not a name of Boiry-Sainte-Rictrude.\"",
+            "property":"name:srp_x_variant"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=101899405 name=\u0411\u0443\u0430\u0440\u0456-\u0421\u0435\u043d-\u041c\u0430\u0440\u0442\u0435\u043d language=ukr privateuse=variant: \"These rows are the neighbouring commune Boiry-Saint-Martin in several scripts, not a name of Boiry-Sainte-Rictrude.\"",
+            "property":"name:ukr_x_variant"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=101899405 name=\u0628\u0648\u064a\u0631\u064a \u0633\u0627\u0646 \u0645\u0627\u0631\u062a\u0646 language=ara privateuse=variant: \"These rows are the neighbouring commune Boiry-Saint-Martin in several scripts, not a name of Boiry-Sainte-Rictrude.\"",
+            "property":"name:ara_x_variant"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=101899405 name=\u5e03\u74e6\u91cc\u5723\u9a6c\u4e39 language=zho privateuse=variant: \"These rows are the neighbouring commune Boiry-Saint-Martin in several scripts, not a name of Boiry-Sainte-Rictrude.\"",
+            "property":"name:zho_x_variant"
+        },
+        {
+            "citation":"Mailwoman gazetteer row spr id=404399615 name=Boiry-Sainte-Rictrude: \"Boiry-Sainte-Rictrude and Boiry-Saint-Martin are two separate adjacent communes, and a localadmin for Boiry-Sainte-Rictrude exists at 50.2020,2.7460.\"",
+            "property":"wof:parent_id"
+        }
+    ],
     "mps:latitude":50.19984,
     "mps:longitude":2.75819,
     "mz:hierarchy_label":1,
@@ -37,9 +67,6 @@
     ],
     "name:ara_x_preferred":[
         "\u0628\u0648\u064a\u0631\u064a \u0633\u0627\u0646 \u0631\u064a\u0633\u062a\u0631\u0648\u062f"
-    ],
-    "name:ara_x_variant":[
-        "\u0628\u0648\u064a\u0631\u064a \u0633\u0627\u0646 \u0645\u0627\u0631\u062a\u0646"
     ],
     "name:arg_x_preferred":[
         "Boiry-Sainte-Rictrude"
@@ -164,9 +191,6 @@
     "name:kaz_x_preferred":[
         "\u0411\u0443\u0430\u0440\u0438-\u0421\u0435\u043d\u0442-\u0420\u0438\u043a\u0442\u0440\u044e\u0434"
     ],
-    "name:kaz_x_variant":[
-        "\u0411\u0443\u0430\u0440\u0438-\u0421\u0435\u043d-\u041c\u0430\u0440\u0442\u0435\u043d"
-    ],
     "name:kon_x_preferred":[
         "Boiry-Sainte-Rictrude"
     ],
@@ -269,9 +293,6 @@
     "name:srp_x_preferred":[
         "\u0411\u043e\u0430\u0440\u0438 \u0421\u0435\u043d\u0442 \u0420\u0438\u043a\u0442\u0440\u0438\u0434"
     ],
-    "name:srp_x_variant":[
-        "\u0411\u043e\u0430\u0440\u0438 \u0421\u0435\u043d \u041c\u0430\u0440\u0442\u0435\u043d"
-    ],
     "name:swa_x_preferred":[
         "Boiry-Sainte-Rictrude"
     ],
@@ -287,15 +308,9 @@
     "name:ukr_x_preferred":[
         "\u0411\u0443\u0430\u0440\u0456-\u0421\u0435\u043d\u0442-\u0420\u0438\u043a\u0442\u0440\u044e\u0434"
     ],
-    "name:ukr_x_variant":[
-        "\u0411\u0443\u0430\u0440\u0456-\u0421\u0435\u043d-\u041c\u0430\u0440\u0442\u0435\u043d"
-    ],
     "name:und_x_variant":[
         "Sainte-Rictrude",
         "Boiry-Sainte-Rictrude"
-    ],
-    "name:unk_x_variant":[
-        "Boiry-Saint-Martin"
     ],
     "name:vec_x_preferred":[
         "Boiry-Sainte-Rictrude"
@@ -328,7 +343,6 @@
         "\u5e03\u74e6\u91cc\u5723\u91cc\u514b\u7279\u5415\u5fb7"
     ],
     "name:zho_x_variant":[
-        "\u5e03\u74e6\u91cc\u5723\u9a6c\u4e39",
         "\u5e03\u74e6\u91cc-\u5723\u91cc\u514b\u7279\u5415\u5fb7"
     ],
     "name:zul_x_preferred":[
@@ -355,14 +369,14 @@
     "src:lbl:centroid":"mapshaper",
     "wd:wordcount":81,
     "wof:belongsto":[
-        85683255,
-        102191581,
-        404227723,
-        404414313,
         85633147,
-        1108826399,
+        85683255,
+        102066049,
+        102191581,
         136253037,
-        102066049
+        404227723,
+        404399615,
+        1108826399
     ],
     "wof:breaches":[],
     "wof:concordances":{
@@ -391,7 +405,7 @@
             "country_id":85633147,
             "county_id":102066049,
             "empire_id":136253037,
-            "localadmin_id":404414313,
+            "localadmin_id":404399615,
             "locality_id":101899405,
             "macrocounty_id":404227723,
             "macroregion_id":1108826399,
@@ -399,9 +413,9 @@
         }
     ],
     "wof:id":101899405,
-    "wof:lastmodified":1706239573,
+    "wof:lastmodified":1796066469,
     "wof:name":"Boiry-Sainte-Rictrude",
-    "wof:parent_id":404414313,
+    "wof:parent_id":404399615,
     "wof:placetype":"locality",
     "wof:repo":"whosonfirst-data-admin-fr",
     "wof:superseded_by":[],

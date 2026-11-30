@@ -13,6 +13,13 @@
     "iso:country":"FR",
     "lbl:latitude":43.610098,
     "lbl:longitude":2.247864,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 3028263: \"Castres\"",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/3028263"
+        }
+    ],
     "mps:latitude":43.610098,
     "mps:longitude":2.247864,
     "mz:hierarchy_label":1,
@@ -383,7 +390,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "fct:id":"0a5e38da-8f76-11e1-848f-cfd5bf3ef515",
-        "gn:id":3028262,
+        "gn:id":3028263,
         "gp:id":583340,
         "qs:id":903022,
         "qs_pg:id":1056238,
@@ -417,7 +424,7 @@
     "wof:lang":[
         "fre"
     ],
-    "wof:lastmodified":1690899545,
+    "wof:lastmodified":1796066469,
     "wof:name":"Castres",
     "wof:parent_id":1159322115,
     "wof:placetype":"locality",

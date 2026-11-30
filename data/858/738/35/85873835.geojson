@@ -13,6 +13,13 @@
     "iso:country":"FR",
     "lbl:latitude":48.855133,
     "lbl:longitude":2.333761,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 6693610: \"Saint-Germain-des-Pr\u00e9s\t48.85377\t2.33331\tP\tPPLX\tFR\t11\t75\t751\t75056\"",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/6693610"
+        }
+    ],
     "mps:latitude":48.855133,
     "mps:longitude":2.333761,
     "mz:hierarchy_label":1,
@@ -196,6 +203,7 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
+        "gn:id":6693610,
         "gp:id":55843772,
         "qs:id":1026421,
         "qs_pg:id":1026421,
@@ -222,7 +230,7 @@
     "wof:lang":[
         "fre"
     ],
-    "wof:lastmodified":1690894436,
+    "wof:lastmodified":1796066469,
     "wof:name":"Saint-Germain-des-Pres",
     "wof:parent_id":1158894241,
     "wof:placetype":"neighbourhood",

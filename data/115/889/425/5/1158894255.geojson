@@ -12,6 +12,13 @@
     "iso:country":"FR",
     "lbl:latitude":48.829474,
     "lbl:longitude":2.444116,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 2983854: \"Paris 12 Reuilly\"",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/2983854"
+        }
+    ],
     "mps:latitude":48.829474,
     "mps:longitude":2.444116,
     "mz:hierarchy_label":1,
@@ -48,6 +55,7 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
+        "gn:id":2983854,
         "wd:id":"Q171689"
     },
     "wof:country":"FR",
@@ -64,7 +72,7 @@
         }
     ],
     "wof:id":1158894255,
-    "wof:lastmodified":1644948155,
+    "wof:lastmodified":1796066469,
     "wof:name":"12th Arrondissement",
     "wof:parent_id":101751119,
     "wof:placetype":"borough",

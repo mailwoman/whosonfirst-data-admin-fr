@@ -12,6 +12,33 @@
     "iso:country":"FR",
     "lbl:latitude":45.772484,
     "lbl:longitude":4.850279,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 6543972: \"Lyon 06\"",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/6543972"
+        },
+        {
+            "citation":"GeoNames row 6543972: \"Lyon 06\"",
+            "property":"name:und_x_variant",
+            "url":"https://www.geonames.org/6543972"
+        },
+        {
+            "citation":"GeoNames row 6543972: \"Lyon 6e\"",
+            "property":"name:und_x_variant",
+            "url":"https://www.geonames.org/6543972"
+        },
+        {
+            "citation":"GeoNames row 6543972: \"Lyon 6\"",
+            "property":"name:und_x_variant",
+            "url":"https://www.geonames.org/6543972"
+        },
+        {
+            "citation":"GeoNames row 6543972: \"Lyon 6\u00e8me\"",
+            "property":"name:und_x_variant",
+            "url":"https://www.geonames.org/6543972"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "name:eng_x_preferred":[
@@ -26,6 +53,12 @@
     "name:fra_x_variant":[
         "Lyon--6E--Arrondissement",
         "6e Arrondissement"
+    ],
+    "name:und_x_variant":[
+        "Lyon 06",
+        "Lyon 6e",
+        "Lyon 6",
+        "Lyon 6\u00e8me"
     ],
     "qs:a0":"France",
     "qs:a1":"RHONE",
@@ -53,7 +86,9 @@
         102072419
     ],
     "wof:breaches":[],
-    "wof:concordances":{},
+    "wof:concordances":{
+        "gn:id":6543972
+    },
     "wof:country":"FR",
     "wof:geomhash":"13836eaf186a2ba3f5c042eeaea16584",
     "wof:hierarchy":[
@@ -70,7 +105,7 @@
         }
     ],
     "wof:id":1360698493,
-    "wof:lastmodified":1540844730,
+    "wof:lastmodified":1796066469,
     "wof:name":"6th Arrondissement",
     "wof:parent_id":101749431,
     "wof:placetype":"borough",
