@@ -11,8 +11,8 @@
     "geom:longitude":0.979077,
     "gn:population":865,
     "iso:country":"FR",
-    "lbl:latitude":44.85033,
-    "lbl:longitude":0.988202,
+    "lbl:latitude":44.819738,
+    "lbl:longitude":0.987369,
     "mps:latitude":44.819738,
     "mps:longitude":0.987369,
     "mz:hierarchy_label":1,
@@ -323,7 +323,7 @@
     "src:geom_alt":[
         "quattroshapes"
     ],
-    "src:lbl:centroid":"whosonfirst",
+    "src:lbl:centroid":"mapshaper",
     "src:population":"geonames",
     "wd:wordcount":75,
     "wof:belongsto":[
