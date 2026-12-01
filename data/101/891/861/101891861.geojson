@@ -332,7 +332,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "fct:id":"0a53fc58-8f76-11e1-848f-cfd5bf3ef515",
-        "gn:id":2977423,
+        "gn:id":2977422,
         "gp:id":626510,
         "qs:id":1232496,
         "qs_pg:id":199931,
@@ -364,7 +364,7 @@
     "wof:lang":[
         "fre"
     ],
-    "wof:lastmodified":1690899734,
+    "wof:lastmodified":1796117942,
     "wof:name":"Saint-Pierre-le-Vieux",
     "wof:parent_id":404376591,
     "wof:placetype":"locality",

@@ -326,7 +326,7 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2980695,
+        "gn:id":2980691,
         "gp:id":627443,
         "qs:id":1201602,
         "qs_pg:id":580262,
@@ -355,7 +355,7 @@
         }
     ],
     "wof:id":101830603,
-    "wof:lastmodified":1690899962,
+    "wof:lastmodified":1796117942,
     "wof:name":"Sainte-Colombe",
     "wof:parent_id":404353875,
     "wof:placetype":"locality",

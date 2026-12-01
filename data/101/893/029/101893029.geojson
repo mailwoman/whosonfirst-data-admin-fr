@@ -335,7 +335,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "fct:id":"0a511682-8f76-11e1-848f-cfd5bf3ef515",
-        "gn:id":3028033,
+        "gn:id":3028031,
         "gp:id":583529,
         "qs:id":1225430,
         "qs_pg:id":1335356,
@@ -367,7 +367,7 @@
     "wof:lang":[
         "fre"
     ],
-    "wof:lastmodified":1690897451,
+    "wof:lastmodified":1796117942,
     "wof:name":"Ceaux-en-Couh\u00e9",
     "wof:parent_id":404409941,
     "wof:placetype":"locality",

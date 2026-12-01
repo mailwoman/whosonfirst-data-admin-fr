@@ -325,7 +325,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "fct:id":"0a4c6e7a-8f76-11e1-848f-cfd5bf3ef515",
-        "gn:id":3026249,
+        "gn:id":3026254,
         "gp:id":584959,
         "qs:id":928767,
         "qs_pg:id":900065,
@@ -357,7 +357,7 @@
     "wof:lang":[
         "fre"
     ],
-    "wof:lastmodified":1690897474,
+    "wof:lastmodified":1796117942,
     "wof:name":"Ch\u00e2teauneuf",
     "wof:parent_id":404414629,
     "wof:placetype":"locality",

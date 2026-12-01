@@ -355,7 +355,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "fct:id":"0a423536-8f76-11e1-848f-cfd5bf3ef515",
-        "gn:id":3005807,
+        "gn:id":3005806,
         "gp:id":29330646,
         "qs_pg:id":911200,
         "wd:id":"Q473279",
@@ -387,7 +387,7 @@
     "wof:lang":[
         "fre"
     ],
-    "wof:lastmodified":1690898185,
+    "wof:lastmodified":1796117942,
     "wof:name":"La Vall\u00e9e-au-Bl\u00e9",
     "wof:parent_id":404428161,
     "wof:placetype":"locality",

@@ -355,7 +355,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "fct:id":"0a58ab9a-8f76-11e1-848f-cfd5bf3ef515",
-        "gn:id":3033331,
+        "gn:id":3033327,
         "gp:id":579391,
         "qs:id":1224684,
         "qs_pg:id":323346,
@@ -392,7 +392,7 @@
     "wof:lang":[
         "fre"
     ],
-    "wof:lastmodified":1706239569,
+    "wof:lastmodified":1796117942,
     "wof:name":"Bernac-Dessus",
     "wof:parent_id":404407841,
     "wof:placetype":"locality",

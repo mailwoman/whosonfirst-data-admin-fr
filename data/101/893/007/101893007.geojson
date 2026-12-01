@@ -359,7 +359,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "fct:id":"0a563b80-8f76-11e1-848f-cfd5bf3ef515",
-        "gn:id":2994846,
+        "gn:id":2994840,
         "gp:id":20201693,
         "qs:id":1229416,
         "qs_pg:id":503728,
@@ -396,7 +396,7 @@
     "wof:lang":[
         "fre"
     ],
-    "wof:lastmodified":1690897405,
+    "wof:lastmodified":1796117942,
     "wof:name":"Mazi\u00e8res-sur-B\u00e9ronne",
     "wof:parent_id":404413873,
     "wof:placetype":"locality",

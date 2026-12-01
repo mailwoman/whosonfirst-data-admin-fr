@@ -346,7 +346,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "fct:id":"0a4780ae-8f76-11e1-848f-cfd5bf3ef515",
-        "gn:id":3029361,
+        "gn:id":3029360,
         "gp:id":582526,
         "qs:id":404312,
         "qs_pg:id":324722,
@@ -383,7 +383,7 @@
     "wof:lang":[
         "fre"
     ],
-    "wof:lastmodified":1706239557,
+    "wof:lastmodified":1796117942,
     "wof:name":"Buxeuil",
     "wof:parent_id":404407981,
     "wof:placetype":"locality",

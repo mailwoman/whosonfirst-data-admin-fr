@@ -371,7 +371,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "fct:id":"0a3fcf76-8f76-11e1-848f-cfd5bf3ef515",
-        "gn:id":2980131,
+        "gn:id":2980128,
         "gp:id":624010,
         "qs_pg:id":1231948,
         "wd:id":"Q1458796",
@@ -399,7 +399,7 @@
         }
     ],
     "wof:id":101880951,
-    "wof:lastmodified":1690896277,
+    "wof:lastmodified":1796117942,
     "wof:name":"Saint-Fiacre",
     "wof:parent_id":404401643,
     "wof:placetype":"locality",

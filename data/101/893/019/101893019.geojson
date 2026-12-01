@@ -332,7 +332,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "fct:id":"0a4805b0-8f76-11e1-848f-cfd5bf3ef515",
-        "gn:id":2981681,
+        "gn:id":2981684,
         "gp:id":622983,
         "qs_pg:id":433715,
         "wd:id":"Q909193",
@@ -361,7 +361,7 @@
         }
     ],
     "wof:id":101893019,
-    "wof:lastmodified":1690897457,
+    "wof:lastmodified":1796117942,
     "wof:name":"Saint-Antoine",
     "wof:parent_id":404400799,
     "wof:placetype":"locality",

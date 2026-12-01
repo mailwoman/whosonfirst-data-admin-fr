@@ -342,7 +342,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "fct:id":"0a5fee78-8f76-11e1-848f-cfd5bf3ef515",
-        "gn:id":2981116,
+        "gn:id":2981114,
         "gp:id":623509,
         "qs:id":930470,
         "qs_pg:id":1231853,
@@ -375,7 +375,7 @@
     "wof:lang":[
         "fre"
     ],
-    "wof:lastmodified":1690897273,
+    "wof:lastmodified":1796117942,
     "wof:name":"Saint-Cirgues",
     "wof:parent_id":404395377,
     "wof:placetype":"locality",
